@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "name": "Rise of the Ottoman Empire",
+    "version": "1.0",
+    "createdAt": "2026-04-25",
+    "yearMin": 1299,
+    "yearMax": 1453,
+    "defaultYear": 1362,
+    "defaultView": { "center": [40.5, 30.0], "zoom": 6 }
+  },
+  "polities": [
+    {
+      "id": "ottoman",
+      "name": "Ottoman Beylik / Empire",
+      "type": "sultanate",
+      "color": "#c0392b",
+      "fillOpacity": 0.35,
+      "borderOpacity": 0.85,
+      "description": "Founded in 1299 by Osman I, grew into a vast empire spanning three continents."
+    },
+    {
+      "id": "byzantine",
+      "name": "Byzantine Empire",
+      "type": "empire",
+      "color": "#8e44ad",
+      "fillOpacity": 0.30,
+      "borderOpacity": 0.80,
+      "description": "Eastern Roman Empire, with its capital at Constantinople until 1453."
+    },
+    {
+      "id": "serbian",
+      "name": "Serbian Despotate",
+      "type": "kingdom",
+      "color": "#2980b9",
+      "fillOpacity": 0.30,
+      "borderOpacity": 0.80,
+      "description": "Serbian state that existed as a vassal or independent entity in the Balkans."
+    },
+    {
+      "id": "karaman",
+      "name": "Karamanids",
+      "type": "principality",
+      "color": "#27ae60",
+      "fillOpacity": 0.30,
+      "borderOpacity": 0.80,
+      "description": "Anatolian beylik centered around Konya, major rival of the Ottomans."
+    }
+  ],
+  "eras": [
+    {
+      "id": "era-osman",
+      "name": "Osman I Period",
+      "yearStart": 1299,
+      "yearEnd": 1326,
+      "color": "#e74c3c",
+      "description": "Foundation of the Ottoman state around Söğüt and expansion into Bithynia."
+    },
+    {
+      "id": "era-orhan",
+      "name": "Orhan Period",
+      "yearStart": 1326,
+      "yearEnd": 1362,
+      "color": "#e67e22",
+      "description": "Capture of Bursa, first European footholds at Gallipoli."
+    },
+    {
+      "id": "era-murad1",
+      "name": "Murad I Period",
+      "yearStart": 1362,
+      "yearEnd": 1389,
+      "color": "#f39c12",
+      "description": "Conquest of Adrianople (Edirne), Battle of Kosovo."
+    },
+    {
+      "id": "era-bayezid",
+      "name": "Bayezid I Period",
+      "yearStart": 1389,
+      "yearEnd": 1402,
+      "color": "#d35400",
+      "description": "Rapid expansion halted by Timur at the Battle of Ankara."
+    },
+    {
+      "id": "era-interregnum",
+      "name": "Ottoman Interregnum",
+      "yearStart": 1402,
+      "yearEnd": 1413,
+      "color": "#95a5a6",
+      "description": "Civil war between Bayezid's sons after defeat at Ankara."
+    },
+    {
+      "id": "era-mehmed1",
+      "name": "Mehmed I Restoration",
+      "yearStart": 1413,
+      "yearEnd": 1421,
+      "color": "#e74c3c",
+      "description": "Reunification of the Ottoman state."
+    },
+    {
+      "id": "era-murad2",
+      "name": "Murad II Period",
+      "yearStart": 1421,
+      "yearEnd": 1451,
+      "color": "#c0392b",
+      "description": "Consolidation, Siege of Constantinople (1422), Battle of Varna."
+    }
+  ],
+  "territories": [
+    {
+      "id": "ott-1299",
+      "polityId": "ottoman",
+      "yearStart": 1299,
+      "yearEnd": 1326,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.5, 39.8], [30.5, 39.8], [30.8, 40.2], [30.3, 40.5], [29.7, 40.4], [29.3, 40.1], [29.5, 39.8]]]
+      },
+      "notes": "Initial Ottoman territory around Söğüt and Eskişehir."
+    },
+    {
+      "id": "ott-1326",
+      "polityId": "ottoman",
+      "yearStart": 1326,
+      "yearEnd": 1362,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[28.5, 39.5], [31.0, 39.5], [31.5, 40.0], [31.0, 40.8], [29.5, 40.9], [28.3, 40.5], [28.0, 40.0], [28.5, 39.5]]]
+      },
+      "notes": "Expansion after capture of Bursa, including most of Bithynia."
+    },
+    {
+      "id": "ott-1362",
+      "polityId": "ottoman",
+      "yearStart": 1362,
+      "yearEnd": 1389,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[25.5, 40.5], [26.5, 41.5], [28.0, 41.8], [29.2, 41.2], [31.5, 40.0], [31.0, 39.0], [28.5, 39.0], [27.0, 39.5], [25.5, 40.0], [25.0, 40.5], [25.5, 40.5]]]
+      },
+      "notes": "Major Balkan expansion under Murad I. Edirne becomes capital."
+    },
+    {
+      "id": "ott-1389",
+      "polityId": "ottoman",
+      "yearStart": 1389,
+      "yearEnd": 1402,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[21.0, 40.0], [22.0, 41.5], [24.0, 42.5], [26.5, 42.0], [28.5, 41.8], [29.2, 41.2], [32.0, 40.0], [32.5, 39.0], [31.0, 38.0], [28.5, 38.5], [27.0, 39.0], [25.0, 39.5], [22.0, 39.5], [21.0, 40.0]]]
+      },
+      "notes": "Rapid expansion under Bayezid I, nearly surrounding Constantinople."
+    },
+    {
+      "id": "ott-1413",
+      "polityId": "ottoman",
+      "yearStart": 1413,
+      "yearEnd": 1453,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[21.5, 40.0], [22.5, 41.5], [24.5, 42.0], [26.5, 42.0], [28.5, 41.5], [29.2, 41.2], [32.5, 40.0], [33.0, 39.0], [31.0, 37.5], [28.5, 38.0], [27.0, 38.5], [25.0, 39.5], [22.0, 39.5], [21.5, 40.0]]]
+      },
+      "notes": "Restored and expanded territory after the Interregnum."
+    },
+    {
+      "id": "byz-1299",
+      "polityId": "byzantine",
+      "yearStart": 1299,
+      "yearEnd": 1362,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [[[28.0, 40.5], [29.2, 41.0], [29.5, 41.3], [28.8, 41.5], [27.5, 41.2], [27.0, 40.8], [28.0, 40.5]]],
+          [[[25.0, 40.0], [26.0, 40.5], [26.5, 41.0], [25.5, 41.2], [24.5, 40.8], [24.0, 40.3], [25.0, 40.0]]]
+        ]
+      },
+      "notes": "Fragmented Byzantine holdings: Constantinople region and Thrace."
+    },
+    {
+      "id": "byz-1362",
+      "polityId": "byzantine",
+      "yearStart": 1362,
+      "yearEnd": 1453,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[28.5, 40.9], [29.2, 41.0], [29.2, 41.2], [28.8, 41.3], [28.5, 41.1], [28.5, 40.9]]]
+      },
+      "notes": "Reduced to Constantinople and immediate surroundings."
+    },
+    {
+      "id": "srb-1299",
+      "polityId": "serbian",
+      "yearStart": 1299,
+      "yearEnd": 1389,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[20.0, 42.0], [22.0, 42.0], [23.0, 42.5], [23.0, 44.0], [21.5, 44.5], [20.0, 44.0], [19.5, 43.0], [20.0, 42.0]]]
+      },
+      "notes": "Serbian Despotate at its height before the Battle of Kosovo."
+    },
+    {
+      "id": "srb-1389",
+      "polityId": "serbian",
+      "yearStart": 1389,
+      "yearEnd": 1453,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[20.5, 43.0], [22.0, 43.0], [22.5, 44.0], [21.5, 44.8], [20.0, 44.5], [19.5, 43.5], [20.5, 43.0]]]
+      },
+      "notes": "Reduced Serbian territory, vassal state after Kosovo."
+    },
+    {
+      "id": "kar-1299",
+      "polityId": "karaman",
+      "yearStart": 1299,
+      "yearEnd": 1402,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[31.5, 37.0], [34.0, 37.0], [35.0, 38.0], [34.5, 39.0], [32.5, 39.5], [31.0, 39.0], [31.0, 38.0], [31.5, 37.0]]]
+      },
+      "notes": "Karamanid beylik centered around Konya and Karaman."
+    },
+    {
+      "id": "kar-1413",
+      "polityId": "karaman",
+      "yearStart": 1413,
+      "yearEnd": 1453,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[32.0, 37.0], [34.5, 37.0], [35.0, 38.0], [34.0, 38.5], [32.5, 38.5], [31.5, 38.0], [32.0, 37.0]]]
+      },
+      "notes": "Reduced Karamanid territory after Ottoman pressure."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "lm-istanbul",
+      "name": "Constantinople",
+      "coords": [41.01, 28.98],
+      "yearStart": 1299,
+      "yearEnd": null,
+      "polityId": "byzantine",
+      "icon": "capital",
+      "description": "Capital of the Byzantine Empire until 1453."
+    },
+    {
+      "id": "lm-bursa",
+      "name": "Bursa",
+      "coords": [40.18, 29.06],
+      "yearStart": 1299,
+      "yearEnd": null,
+      "polityId": "ottoman",
+      "icon": "capital",
+      "description": "First major Ottoman capital, captured in 1326."
+    },
+    {
+      "id": "lm-edirne",
+      "name": "Edirne",
+      "coords": [41.68, 26.56],
+      "yearStart": 1362,
+      "yearEnd": null,
+      "polityId": "ottoman",
+      "icon": "capital",
+      "description": "Ottoman capital from 1369 to 1453."
+    },
+    {
+      "id": "lm-konya",
+      "name": "Konya",
+      "coords": [37.87, 32.49],
+      "yearStart": 1299,
+      "yearEnd": null,
+      "polityId": "karaman",
+      "icon": "capital",
+      "description": "Capital of the Karamanid beylik."
+    },
+    {
+      "id": "lm-thessaloniki",
+      "name": "Thessaloniki",
+      "coords": [40.64, 22.94],
+      "yearStart": 1299,
+      "yearEnd": null,
+      "polityId": "byzantine",
+      "icon": "city",
+      "description": "Major Byzantine city, changed hands multiple times."
+    },
+    {
+      "id": "lm-gallipoli",
+      "name": "Gallipoli",
+      "coords": [40.41, 26.67],
+      "yearStart": 1354,
+      "yearEnd": null,
+      "polityId": "ottoman",
+      "icon": "fort",
+      "description": "First Ottoman stronghold in Europe, captured in 1354."
+    },
+    {
+      "id": "lm-kosovo",
+      "name": "Kosovo Field",
+      "coords": [42.65, 21.17],
+      "yearStart": 1389,
+      "yearEnd": 1389,
+      "polityId": null,
+      "icon": "battle",
+      "description": "Battle of Kosovo (1389) — decisive Ottoman victory over Serbian coalition."
+    },
+    {
+      "id": "lm-ankara",
+      "name": "Ankara",
+      "coords": [39.93, 32.85],
+      "yearStart": 1299,
+      "yearEnd": null,
+      "polityId": null,
+      "icon": "city",
+      "description": "Site of the Battle of Ankara (1402), Timur defeated Bayezid I."
+    },
+    {
+      "id": "lm-sogut",
+      "name": "Söğüt",
+      "coords": [40.03, 30.18],
+      "yearStart": 1299,
+      "yearEnd": null,
+      "polityId": "ottoman",
+      "icon": "city",
+      "description": "Birthplace of the Ottoman dynasty."
+    },
+    {
+      "id": "lm-nicopolis",
+      "name": "Nicopolis",
+      "coords": [43.7, 24.9],
+      "yearStart": 1396,
+      "yearEnd": 1396,
+      "polityId": null,
+      "icon": "battle",
+      "description": "Battle of Nicopolis (1396) — Ottoman victory over a Crusader army."
+    },
+    {
+      "id": "lm-varna",
+      "name": "Varna",
+      "coords": [43.21, 27.91],
+      "yearStart": 1444,
+      "yearEnd": 1444,
+      "polityId": null,
+      "icon": "battle",
+      "description": "Battle of Varna (1444) — Ottoman victory, death of King Władysław III."
+    }
+  ],
+  "referenceImages": []
+}

@@ -1,0 +1,28 @@
+export const en = {
+  appName: 'ChronoMap',
+  loadProject: 'Load Project',
+  loadExample: 'Example Project',
+  exportProject: 'Export',
+  noProjectLoaded: 'No project loaded',
+  loadOrCreate: 'Load a project file or try the example project to get started.',
+  year: 'Year',
+  polities: 'Polities',
+  eras: 'Eras',
+  territories: 'Territories',
+  landmarks: 'Landmarks',
+  viewMode: 'View',
+  editMode: 'Edit',
+  recover: 'Recover',
+  recoverPrompt: 'A previous session was found. Would you like to recover it?',
+  recoverYes: 'Yes, recover',
+  recoverNo: 'No, start fresh',
+  invalidFile: 'Invalid project file. Please select a valid .chronomap.json file.',
+  era: 'Era',
+  projectManager: 'Projects',
+  newProject: 'New Project',
+  deleteProject: 'Delete Project',
+  duplicateProject: 'Duplicate',
+  browserStorageNotice: 'Your projects are stored in this browser. Export to .chronomap.json files for backup.',
+} as const;
+
+export type I18nKey = keyof typeof en;
